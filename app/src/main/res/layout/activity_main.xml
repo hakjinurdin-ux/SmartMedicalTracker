@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Pasien"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/et_patient_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan nama pasien"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Pilihan Alat"
+        android:textSize="16sp" />
+
+    <RadioGroup
+        android:id="@+id/rg_device_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_thermometer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Termometer Digital" />
+
+        <RadioButton
+            android:id="@+id/rb_oximeter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Oksimeter" />
+
+        <RadioButton
+            android:id="@+id/rb_tensimeter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tensimeter" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Nilai Angka"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/et_measurement_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan nilai"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/btn_process"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="PROSES DAN KIRIM" />
+
+</LinearLayout>
